@@ -1,0 +1,13 @@
+<odoo>
+      <record id="hr_kanban_view_employee_inherit_birthday" model="ir.ui.view">
+        <field name="name">hr.employee.kanban.inherit.birthday</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.hr_kanban_view_employees"/>
+        <field name="arch" type="xml">
+            <xpath expr="//li[@id='last_login']" position="inside">
+                <field name="birthday" widget="birthday_month"/>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

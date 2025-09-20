@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="birthday_widget.BirthdayMonthField" owl="1">
+        <t t-if="props.readonly">
+            <t t-set="days" t-value="isBirthdayMonth" />
+            <div>
+                <t t-esc="BDMonthString"/>
+            </div>
+        </t>
+        <t t-else="">
+            <div>
+                <t t-component="pickerComponent" date="props.value or false" onDateTimeChanged.bind="onDateTimeChanged" />
+            </div>
+        </t>
+    </t>
+
+</templates>
